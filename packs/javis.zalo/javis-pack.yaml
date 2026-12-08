@@ -17,7 +17,7 @@ format: javis-pack
 spec: 1
 
 id: javis.zalo
-version: 2.0.2
+version: 2.0.3
 
 name:
   vi: Zalo mở rộng
